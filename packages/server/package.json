@@ -58,7 +58,7 @@
     "@opentelemetry/instrumentation-dataloader": "0.35.0",
     "@opentelemetry/instrumentation-express": "0.66.0",
     "@opentelemetry/instrumentation-graphql": "0.66.0",
-    "@opentelemetry/instrumentation-http": "0.218.0",
+    "@opentelemetry/instrumentation-http": "0.222.0",
     "@opentelemetry/instrumentation-ioredis": "0.66.0",
     "@opentelemetry/instrumentation-pg": "0.70.0",
     "@opentelemetry/instrumentation-runtime-node": "0.31.0",
